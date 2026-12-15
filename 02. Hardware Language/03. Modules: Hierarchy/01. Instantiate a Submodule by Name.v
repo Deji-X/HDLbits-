@@ -8,6 +8,8 @@ module mod_a (
     input in2,
     output out
 );
+
+
     assign out = in1 & in2;
 endmodule
 Build top_module with inputs a and b and output out. Instantiate one copy of mod_a, connecting a to in1, b to in2, and out to out.
