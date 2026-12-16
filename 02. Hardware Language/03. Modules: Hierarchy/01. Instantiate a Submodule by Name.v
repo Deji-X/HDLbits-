@@ -24,4 +24,10 @@ Named port connection syntax is instance_name ( .port_name(signal_name), ... ). 
 Do not modify mod_a; only write top_module.
 */
 
+module mod_a(
+    input in1,
+    input in2,
+    output out
+);
 
+endmodule
